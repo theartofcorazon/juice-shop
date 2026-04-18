@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"semgrep.scan.onlyGitDirty": false
+	}
+}
